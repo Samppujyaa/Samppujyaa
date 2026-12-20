@@ -1,6 +1,6 @@
 ## Hey, this is Samp!
 
-I like figuring out how things work and building projects.
+I love figuring out how things work and building projects.
 
 Learning every single day. 
 Open-source & build-in-public guy.
