@@ -1,4 +1,4 @@
-## Hey, I'm Samp!
+## Hey, this is Samp!
 
 I like figuring out how things work and building projects.
 
