@@ -1,4 +1,4 @@
-## Hey, I'm Sampujya 👋
+## Hey, I'm Samp!
 
 I like figuring out how things work and building projects.
 
